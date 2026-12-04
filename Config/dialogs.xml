@@ -1,0 +1,17 @@
+<configs>
+  <insertBefore xpath="/dialogs/dialog[@id='junkDrone']/statement[@id='start']/response_entry[@id='done']">
+    <response_entry id="silent_on" />
+    <response_entry id="silent_off" />
+  </insertBefore>
+
+  <insertBefore xpath="/dialogs/dialog[@id='junkDrone']/response[@id='done']">
+    <response id="silent_on" text="dialog_drone_silent_on">
+      <requirement type="DroneState" value="QuietOff" requirementtype="Hide" />
+      <action type="Trader" id="drone_silent_on" />
+    </response>
+    <response id="silent_off" text="dialog_drone_silent_off">
+      <requirement type="DroneState" value="QuietOn" requirementtype="Hide" />
+      <action type="Trader" id="drone_silent_off" />
+    </response>
+  </insertBefore>
+</configs>

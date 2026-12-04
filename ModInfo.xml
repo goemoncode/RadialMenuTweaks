@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+    <Name value="RadialMenuTweaks" />
+    <DisplayName value="Radial Menu Tweaks" />
+    <Description value="Standardizes radial menu layouts for vehicles and drones." />
+    <Author value="goemoncode" />
+    <Version value="1.0.0" />
+    <Website value="" />
+</xml>

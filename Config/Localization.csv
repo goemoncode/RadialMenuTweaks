@@ -1,0 +1,3 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,KeepLoaded,english,german,spanish,french,italian,japanese,koreana,polish,brazilian,russian,turkish,schinese,tchinese,ukrainian
+dialog_drone_silent_on,npc,Dialog,,,,Be quiet.,Sei leise.,Guarda silencio.,Tais-toi.,Fai silenzio.,静かにしろ。,조용히 해.,Bądź cicho.,Fique quieto.,Тихо.,Sessiz ol.,安静点。,安靜點。,Тихо.
+dialog_drone_silent_off,npc,Dialog,,,,You can speak now.,Du kannst jetzt sprechen.,Ya puedes hablar.,Tu peux parler maintenant.,Ora puoi parlare.,もう話していいぞ。,이제 말해도 돼.,Możesz już mówić.,Pode falar agora.,Теперь можешь говорить.,Şimdi konuşabilirsin.,现在可以说话了。,現在可以說話了。,Тепер можеш говорити.
